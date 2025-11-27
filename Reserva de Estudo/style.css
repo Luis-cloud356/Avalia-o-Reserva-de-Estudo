@@ -1,0 +1,92 @@
+header {
+    background: gray;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+     margin-bottom: 0.5rem;
+     color:black;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.cadastro {
+  align-items: center;
+  display: flex;
+  margin-left: 680px;
+  text-decoration: none;
+}
+
+.cadastrar {
+    text-align: center;   
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    align-items: center;
+   
+}
+
+.tabela{
+    width:90%;
+    max-width: 1000px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding:20px;
+    transition: transform 0.3s ease;
+
+
+}
+
+.tabela h2{
+    margin-bottom: 20px;
+    text-align: center;
+    color: #2c3e50;
+}
+
+thead{
+    background: #34495e;
+    color:#fff;
+}
+
+thead th{
+    padding: 14px;
+    text-align: left;
+    font-size: 16px;
+}
+
+tbody tr:nth-child(odd) {background-color: #fef9e7;}
+
+tbody tr:nth-child(even) {background-color: #f5eef8;}
+
+tbody td{
+    padding: 12px 14px;
+    font-size: 15px;
+}
+
+table {
+margin-left: 250px;
+}
